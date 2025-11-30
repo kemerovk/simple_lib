@@ -1,0 +1,160 @@
+/* src/App.css */
+
+/* 1. Глобальный сброс и фон */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6; /* Светло-серый фон всего сайта */
+  margin: 0;
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Контейнер для центрирования контента */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* 2. Навигация (Темная полоса) */
+.navbar {
+  background-color: #2c3e50; /* Темно-синий цвет */
+  color: white;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin-bottom: 40px;
+}
+
+.navbar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Логотип слева, ссылки справа */
+  padding: 0 20px;
+}
+
+.nav-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ecf0f1;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #bdc3c7;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+  padding: 5px 0;
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: #fff;
+  border-bottom: 2px solid #3498db;
+}
+
+/* 3. Карточка (Белый блок) */
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05); /* Легкая тень */
+  padding: 30px;
+  border: 1px solid #e1e4e8;
+}
+
+/* Заголовок страницы + Кнопка справа */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f0f2f5;
+  padding-bottom: 15px;
+}
+
+.page-header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #2c3e50;
+}
+
+/* 4. Кнопки */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: background 0.2s;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background-color: #3498db; /* Яркий синий */
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #2980b9;
+}
+
+/* 5. Красивая таблица */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.data-table th {
+  background-color: #f8f9fa; /* Серый фон заголовков */
+  color: #7f8c8d;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  text-align: left;
+  padding: 15px;
+  border-bottom: 2px solid #e1e4e8;
+}
+
+.data-table td {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  color: #2c3e50;
+  vertical-align: middle;
+}
+
+/* Эффект при наведении на строку */
+.data-table tr:hover {
+  background-color: #fcfcfc;
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Тег для жанров (маленькие плашки) */
+.badge {
+  display: inline-block;
+  background-color: #e8f4fd;
+  color: #3498db;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  margin-right: 5px;
+  font-weight: 500;
+}
