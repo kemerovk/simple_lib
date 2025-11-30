@@ -4,9 +4,8 @@ import java.util.Set;
 
 public record CreateBookRequest(
         String title,
-        String isbn,
         LocalDate publishedAt,
         String description,
-        Long authorId,
-        Set<Long> genreIds
+        Integer authorId,
+        Set<Integer> genreIds
 ) {}
